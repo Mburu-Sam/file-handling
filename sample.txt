@@ -1,0 +1,4 @@
+File handling in Python allows you to read from and write to files easily.
+It is important to handle errors, such as missing files or permission issues.
+Using try-except blocks helps prevent your program from crashing.
+Always close files or use 'with' statements to manage resources safely.
